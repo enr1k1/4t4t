@@ -1,0 +1,8 @@
+{
+  "appId": "ru.geocad.mobile",
+  "appName": "GeoCAD Mobile",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

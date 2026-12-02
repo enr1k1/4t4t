@@ -1,0 +1,13 @@
+{
+  "name": "GeoCAD Mobile",
+  "short_name": "GeoCAD",
+  "description": "CAD для геодезиста и маркшейдера: DXF/DWG, GPS, геодезические задачи, поверхности и объёмы",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#15191e",
+  "theme_color": "#1f252c",
+  "lang": "ru",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
