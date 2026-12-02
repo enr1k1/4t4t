@@ -1,8 +1,10 @@
 name: Web-версия (GitHub Pages)
 
-# Запуск вручную: Actions → «Web-версия (GitHub Pages)» → Run workflow.
 # Требуется включить Pages: Settings → Pages → Source: GitHub Actions.
+# Публикуется при push в main или вручную (Actions → «Web-версия (GitHub Pages)» → Run workflow).
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

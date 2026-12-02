@@ -56,7 +56,9 @@ export function pickFile(accept: string): Promise<File | null> {
   return new Promise((res) => {
     const inp = document.createElement('input');
     inp.type = 'file';
-    inp.accept = accept;
+    // iOS не знает типов .dxf/.dwg/.obj и делает такие файлы неактивными — фильтр не задаём
+    const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (!ios) inp.accept = accept;
     inp.style.display = 'none';
     document.body.appendChild(inp);
     inp.addEventListener('change', () => {
